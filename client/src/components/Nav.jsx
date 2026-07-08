@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef } from 'react';
 
 const AnimatedNavLink = ({ href, children }) => {
   return (
-    <a href={href} className="group relative inline-flex items-center px-2 pt-2 text-sm font-medium text-gray-400 hover:text-white transition-colors duration-300">
+    <a href={href} className="group relative inline-flex items-center px-2 py-1 text-sm font-medium text-gray-200 hover:text-white transition-colors duration-300">
       <span className="absolute left-0 bottom-0 h-0.5 w-0 bg-white transition-all duration-300 group-hover:w-full"></span>
       {children}
     </a>
@@ -42,44 +42,37 @@ export function Navbar() {
 
   const logoElement = (
     <div className="flex items-center space-x-3">
-      <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-gray-400 to-white">
-        Unity Title
-      </span>
+      <img src="/logounity.png" alt="Unity Title" className="h-10 w-auto object-contain" />
     </div>
   );
 
-  const loginButtonElement = (
-    <button className="px-4 py-2 sm:px-3 text-xs sm:text-sm font-medium rounded-lg border border-transparent bg-gradient-to-r from-gray-500 to-gray-600 text-white hover:from-gray-400 hover:to-gray-500 transition-all duration-300 shadow-lg w-full sm:w-auto">
-      LogIn
-    </button>
-  );
-
-  const signupButtonElement = (
-    <button className="mt-2 px-4 py-2 sm:px-3 text-xs sm:text-sm font-medium rounded-lg border border-transparent bg-gradient-to-br from-indigo-500 to-pink-500 text-white hover:from-indigo-400 hover:to-pink-400 transition-all duration-300 shadow-lg w-full sm:w-auto">
-      Signup
-    </button>
-  );
-
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 flex items-center px-6 py-4 backdrop-blur-lg bg-[rgba(31,31,31,0.6)] border-b border-[rgba(255,255,255,0.1)] shadow-lg">
-      <div className="flex items-center justify-between w-full">
+    <header className="absolute top-0 left-0 right-0 z-50 flex items-center px-6 py-4">
+      <div className="flex items-center justify-between w-full relative">
         <div className="flex items-center space-x-3">
           {logoElement}
         </div>
 
-        <nav className="hidden md:flex items-center space-x-6">
+        <nav className="hidden md:flex items-center space-x-6 absolute left-1/2 transform -translate-x-1/2 bg-white/10 backdrop-blur-lg px-8 py-1.5 rounded-full border border-white/20 shadow-lg">
           {navLinksData.map((link) => (
             <AnimatedNavLink key={link.href} href={link.href}>
               {link.label}
             </AnimatedNavLink>
           ))}
         </nav>
-
-        <div className="hidden md:flex items-center space-x-3">
-          {loginButtonElement}
-          {signupButtonElement}
+        
+        {/* Social Icons (Desktop) */}
+        <div className="hidden md:flex items-center space-x-3 hero-social bg-white/10 backdrop-blur-lg px-4 py-1.5 rounded-full border border-white/20 shadow-lg">
+          <a href="https://www.facebook.com/UnityTitleGroup" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="hover:scale-110 transition-transform duration-300">
+            <img src="/facebook.jpg" alt="Facebook" className="w-full h-full object-cover rounded-full" />
+          </a>
+          <a href="https://www.instagram.com/unitytitlegroup?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="overflow-hidden hover:scale-110 transition-transform duration-300">
+            <img src="/insta.jpg" alt="Instagram" className="w-full h-full object-cover scale-[1.35]" />
+          </a>
+          <a href="https://www.linkedin.com/company/unitytitlegroup/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="overflow-hidden hover:scale-110 transition-transform duration-300">
+            <img src="/linked.jpg" alt="LinkedIn" className="w-full h-full object-cover scale-[1.85]" />
+          </a>
         </div>
-
         <button className="md:hidden p-2 rounded-lg hover:bg-white/10" onClick={toggleMenu} aria-label={isOpen ? 'Close Menu' : 'Open Menu'}>
           {isOpen ? (
             <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12"></path></svg>
@@ -100,10 +93,7 @@ export function Navbar() {
                 </a>
               ))}
             </nav>
-            <div className="space-y-3">
-              {loginButtonElement}
-              {signupButtonElement}
-            </div>
+
           </div>
         </div>
       )}

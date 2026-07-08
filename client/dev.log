@@ -7,3 +7,98 @@
 
   ➜  Local:   http://localhost:5173/
   ➜  Network: use --host to expose
+3:16:37 PM [vite] hmr update /src/index.css
+3:16:38 PM [vite] hmr update /src/index.css
+3:16:40 PM [vite] hmr update /src/index.css
+3:19:23 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:19:26 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:19:39 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:19:42 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:20:12 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:20:57 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:22:18 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:23:20 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:24:47 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:26:31 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:27:12 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:27:36 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:28:13 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:29:28 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:30:21 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+3:32:19 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:34:22 PM [vite] hmr update /src/index.css
+3:34:34 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:35:24 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:36:31 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:36:40 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:37:01 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:37:08 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:37:11 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:37:13 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:37:52 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:38:05 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:38:11 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:38:41 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:38:42 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:38:45 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:38:46 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:38:50 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:39:02 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:40:52 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:41:09 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:41:18 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:41:21 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:41:27 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:41:37 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:43:00 PM [vite] page reload index.html
+3:43:11 PM [vite] hmr update /src/index.css
+3:43:56 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:44:50 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:44:52 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:44:53 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:44:56 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:47:23 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:50:04 PM [vite] hmr update /src/index.css
+3:50:29 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:53:52 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:56:20 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:57:02 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:57:24 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:57:26 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:57:36 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:58:49 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+3:59:23 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:00:12 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:01:25 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:01:34 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:02:07 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:02:31 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:03:19 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:03:55 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:05:12 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:05:28 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:05:36 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:05:47 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:06:15 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:08:04 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:13:36 PM [vite] hmr update /src/App.jsx, /src/index.css
+4:16:30 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:25:22 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:39:07 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:39:37 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:40:00 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:40:10 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:40:33 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:40:42 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:42:07 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:42:55 PM [vite] hmr update /src/index.css
+4:44:03 PM [vite] hmr update /src/components/Hero.jsx, /src/index.css
+4:44:15 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+4:46:31 PM [vite] hmr update /src/components/Nav.jsx, /src/index.css
+5:07:32 PM [vite] hmr update /src/App.jsx, /src/index.css
+5:08:00 PM [vite] hmr update /src/index.css
+5:10:54 PM [vite] hmr update /src/index.css
+5:12:42 PM [vite] hmr update /src/index.css
+5:41:48 PM [vite] vite.config.js changed, restarting server...
+Re-optimizing dependencies because lockfile has changed
+5:41:48 PM [vite] server restarted.
