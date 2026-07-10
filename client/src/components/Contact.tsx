@@ -149,8 +149,7 @@ export default function Contact() {
           <div className="mt-10 inline-flex">
             <a href="tel:4028843650" className="flex items-center gap-3 bg-white/10 backdrop-blur-lg px-6 py-3.5 rounded-full border border-white/20 shadow-lg group hover:bg-white/20 transition-all">
               <Phone className="w-5 h-5 text-white/80 group-hover:text-white transition-colors" />
-              <span className="text-lg md:text-xl font-sans font-bold text-white tracking-widest lining-nums">
-                402.884.3650
+              <span className="text-lg md:text-xl font-sans font-bold text-white tracking-widest lining-nums">  
               </span>
             </a>
           </div>
