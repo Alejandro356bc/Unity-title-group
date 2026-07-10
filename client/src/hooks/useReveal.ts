@@ -1,12 +1,12 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, RefObject } from 'react';
 
 /**
  * Mirrors the original vanilla-JS scroll-reveal behavior:
  * adds a "visible" class once the element crosses the viewport threshold.
  */
-export default function useReveal(threshold = 0.15) {
-  const ref = useRef(null);
-  const [visible, setVisible] = useState(false);
+export default function useReveal<T extends HTMLElement = HTMLElement>(threshold: number = 0.15) {
+  const ref = useRef<T>(null);
+  const [visible, setVisible] = useState<boolean>(false);
 
   useEffect(() => {
     const el = ref.current;
@@ -25,5 +25,5 @@ export default function useReveal(threshold = 0.15) {
     return () => observer.disconnect();
   }, [threshold]);
 
-  return [ref, visible];
+  return [ref, visible] as const;
 }
